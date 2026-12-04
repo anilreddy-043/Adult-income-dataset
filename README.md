@@ -111,11 +111,4 @@ Adult-Income-Dataset/
 - Applying machine learning classification techniques.
 - Understanding model evaluation methods.
 
-## 🚀 Future Improvements
-
-- Improve classification performance through hyperparameter tuning.
-- Perform feature selection.
-- Compare multiple machine learning algorithms.
-- Develop an interactive income prediction application using Streamlit.
-
 
