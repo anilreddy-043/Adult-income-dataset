@@ -75,19 +75,3 @@ The Adult Income Dataset contains information about individuals, including:
 
 ## 🤖 Machine Learning
 
-This dataset can be used to build classification models such as:
-
-- Logistic Regression
-- Decision Tree Classifier
-- Random Forest Classifier
-- K-Nearest Neighbors (KNN)
-
-Model performance can be evaluated using:
-
-- Accuracy Score
-- Precision
-- Recall
-- F1-Score
-- Confusion Matrix
-
-
