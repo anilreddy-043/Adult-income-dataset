@@ -118,12 +118,4 @@ Adult-Income-Dataset/
 - Compare multiple machine learning algorithms.
 - Develop an interactive income prediction application using Streamlit.
 
-## 👨‍💻 Author
-
-**SEELAM ANIL REDDY**
-
-Aspiring Data Scientist | Python Developer
-
-- GitHub: [anilreddy-043](https://github.com/anilreddy-043)
-- LinkedIn: [Anil Reddy Seelam](https://www.linkedin.com/in/anil-reddy-seelam/)
 
