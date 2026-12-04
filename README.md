@@ -50,28 +50,4 @@ The Adult Income Dataset contains information about individuals, including:
 - Scikit-learn
 - Jupyter Notebook
 
-## 🔍 Project Workflow
-
-1. Data Collection
-2. Data Loading
-3. Data Cleaning
-4. Handling Missing Values
-5. Exploratory Data Analysis (EDA)
-6. Data Visualization
-7. Feature Engineering
-8. Data Preprocessing
-9. Machine Learning Model Building
-10. Model Evaluation
-
-## 📈 Analysis Performed
-
-- Income distribution analysis.
-- Age-wise income comparison.
-- Education level vs. income analysis.
-- Gender-based income distribution.
-- Occupation and workclass analysis.
-- Working hours vs. income.
-- Correlation analysis between numerical features.
-
-## 🤖 Machine Learning
 
