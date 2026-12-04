@@ -127,6 +127,3 @@ Aspiring Data Scientist | Python Developer
 - GitHub: [anilreddy-043](https://github.com/anilreddy-043)
 - LinkedIn: [Anil Reddy Seelam](https://www.linkedin.com/in/anil-reddy-seelam/)
 
----
-
-⭐ If you find this project useful, don't forget to give it a star!
