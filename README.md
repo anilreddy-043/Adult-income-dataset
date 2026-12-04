@@ -90,15 +90,4 @@ Model performance can be evaluated using:
 - F1-Score
 - Confusion Matrix
 
-## 📁 Project Structure
 
-```text
-Adult-Income-Dataset/
-│
-├── Adult-Income-Dataset.csv
-├── Adult-Income-Dataset.ipynb
-├── README.md
-└── requirements.txt
-```
-
-*Update the filenames according to your actual repository structure.*
