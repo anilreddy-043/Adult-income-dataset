@@ -39,15 +39,3 @@ The Adult Income Dataset contains information about individuals, including:
 | Hours-per-week | Working hours per week |
 | Native-country | Country of origin |
 | Income | Income category (<=50K or >50K) |
-
-## 🛠️ Technologies Used
-
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Scikit-learn
-- Jupyter Notebook
-
-
