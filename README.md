@@ -102,13 +102,3 @@ Adult-Income-Dataset/
 ```
 
 *Update the filenames according to your actual repository structure.*
-
-## 💡 Key Learnings
-
-- Practical experience in data cleaning and preprocessing.
-- Understanding demographic and income-related patterns.
-- Developing data visualization skills.
-- Applying machine learning classification techniques.
-- Understanding model evaluation methods.
-
-
