@@ -9,17 +9,4 @@ The project uses Python and data analysis techniques to explore the dataset, ide
 <img width="1347" height="895" alt="image" src="https://github.com/user-attachments/assets/13259b05-5bc1-4629-9aa4-c0057f7c3a3b" />
 
 
-## 🎯 Project Objectives
-
-- Analyze demographic and socioeconomic information.
-- Perform data cleaning and preprocessing.
-- Handle missing values and duplicate records.
-- Conduct Exploratory Data Analysis (EDA).
-- Identify important factors influencing income.
-- Visualize income distribution and feature relationships.
-- Build machine learning models for income classification.
-
-## 📂 Dataset Description
-
-The Adult Income Dataset contains information about individuals, including:
 
