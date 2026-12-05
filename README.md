@@ -23,19 +23,3 @@ The project uses Python and data analysis techniques to explore the dataset, ide
 
 The Adult Income Dataset contains information about individuals, including:
 
-| Feature | Description |
-|---|---|
-| Age | Age of the individual |
-| Workclass | Type of employment |
-| Education | Education level |
-| Education-num | Years of education |
-| Marital-status | Marital status |
-| Occupation | Type of occupation |
-| Relationship | Relationship status |
-| Race | Race category |
-| Sex | Gender |
-| Capital-gain | Capital gains |
-| Capital-loss | Capital losses |
-| Hours-per-week | Working hours per week |
-| Native-country | Country of origin |
-| Income | Income category (<=50K or >50K) |
