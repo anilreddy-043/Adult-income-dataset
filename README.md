@@ -8,6 +8,8 @@ The main objective is to analyze the Adult Census Income Dataset and identify pa
 
 This project demonstrates practical skills in Data Cleaning, Exploratory Data Analysis (EDA), Data Visualization, and Machine Learning.
 
+<img width="1347" height="895" alt="image" src="https://github.com/user-attachments/assets/13259b05-5bc1-4629-9aa4-c0057f7c3a3b" />
+
 ## 🎯 Objectives
 
 - Analyze demographic and employment-related information.
